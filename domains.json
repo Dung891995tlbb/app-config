@@ -1,0 +1,4 @@
+{
+  "payload": "{\"version\":1,\"endpoints\":[{\"api\":\"https://api.comnguoinovel.site/api\",\"assets\":\"https://assets.comnguoinovel.site\",\"web\":\"https://comnguoinovel.site\"}],\"issuedAt\":\"2026-12-01T13:26:35.467Z\"}",
+  "signature": "BFPFn3rmauplBZ0v8cKXgDp7xfyJnrqMgV6Ou0Oxt65LVI+va89rgm2IBuaxkSZf9K8iBD7mkIon508/sqNaCQ=="
+}
